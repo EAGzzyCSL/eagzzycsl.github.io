@@ -57,7 +57,7 @@
     "postcss": "^8.5.29",
     "postcss-scss": "^4.0.9",
     "prettier": "^3.9.9",
-    "stylelint": "^17.16.0",
+    "stylelint": "^18.1.0",
     "typescript": "^6.0.3",
     "vite": "^8.3.3",
     "vitest": "^5.1.0"

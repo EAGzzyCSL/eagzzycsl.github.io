@@ -8,6 +8,8 @@ export default {
       { ignoreAtRules: ['mixin', 'function'] },
     ],
     'declaration-property-value-no-unknown': null,
+    // CSS-only rule: Sass variables and expressions are not valid CSS values.
+    'value-no-invalid': null,
     'scss/declaration-property-value-no-unknown': true,
     'selector-class-pattern': null,
     'scss/selector-class-pattern': [
