@@ -1,0 +1,92 @@
+// Page-specific composition only; typography and controls use the MUI theme.
+.solar-calendar {
+  position: relative;
+  min-height: max(800px, 100svh);
+  background: #fff;
+  isolation: isolate;
+
+  > :first-child {
+    position: relative;
+    z-index: 3;
+  }
+}
+
+.content {
+  padding: 20px clamp(24px, 4vw, 80px);
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-right: 16px;
+  margin-left: auto;
+}
+
+.status {
+  position: relative;
+  z-index: 2;
+}
+
+.summary {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  width: max-content;
+  max-width: 90%;
+  color: #a27d50;
+  text-align: center;
+  pointer-events: none;
+  transform: translateX(-50%);
+
+  .summary-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.chart-stage {
+  margin: 0;
+}
+
+.chart {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+  user-select: none;
+
+  .chart-label {
+    fill: #707568;
+  }
+}
+
+.time-label {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (width <= 640px) {
+  .solar-calendar {
+    min-height: max(850px, 100svh);
+  }
+
+  .content {
+    padding: 12px 24px;
+  }
+
+  .controls {
+    gap: 0;
+    margin-right: 0;
+  }
+
+  .summary {
+    gap: 16px;
+  }
+}

@@ -1,0 +1,31 @@
+.shooting-star {
+  opacity: 0;
+  animation: shooting-star 1.6s ease-out forwards;
+}
+
+@keyframes shooting-star {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+
+  15% {
+    opacity: 0.85;
+  }
+
+  70% {
+    opacity: 0.65;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(120px, 55px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shooting-star {
+    display: none;
+    animation: none;
+  }
+}

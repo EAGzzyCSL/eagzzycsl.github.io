@@ -50,6 +50,11 @@
     "title": "模板"
   },
   {
+    "appId": "SolarCalendar",
+    "shortId": "solar",
+    "title": "日光年历"
+  },
+  {
     "appId": "UtilityApps",
     "shortId": "utility",
     "title": "工具应用集"

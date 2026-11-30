@@ -1,0 +1,27 @@
+.ornament {
+  position: absolute;
+  z-index: 1;
+  transform-origin: 0 0;
+}
+
+.string {
+  position: absolute;
+  left: -0.5px;
+  width: 1px;
+  pointer-events: none;
+  background: rgb(255 246 226 / 70%);
+  box-shadow: 0 0 1px rgb(112 88 88 / 30%);
+  transform-origin: top center;
+}
+
+.anchor {
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: 4px;
+  height: 4px;
+  pointer-events: none;
+  background: #fff4eb;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgb(199 142 134 / 60%);
+}

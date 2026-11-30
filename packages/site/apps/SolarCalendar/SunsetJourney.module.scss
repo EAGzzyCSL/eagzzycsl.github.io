@@ -1,0 +1,54 @@
+.departure {
+  transform-origin: -20px 0;
+
+  &[data-phase='startup'] {
+    animation: engine-start var(--startup-duration, 1800ms) ease-in-out;
+  }
+
+  &[data-phase='launch'] {
+    animation: pull-away 550ms ease-out;
+  }
+}
+
+// Pause for 400ms, one engine kick and a smaller rebound, then settle.
+@keyframes engine-start {
+  0%,
+  22.22% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  35% {
+    transform: translateY(1px) rotate(1.2deg);
+  }
+
+  55.56% {
+    transform: translateY(-0.45px) rotate(-0.5deg);
+  }
+
+  78%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+// Briefly lift the nose around the rear wheel, then settle into the road slope.
+@keyframes pull-away {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  30% {
+    transform: rotate(-2deg);
+  }
+
+  70% {
+    transform: rotate(-0.5deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .departure[data-phase] {
+    animation: none;
+  }
+}
