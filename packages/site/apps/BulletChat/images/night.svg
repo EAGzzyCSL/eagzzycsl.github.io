@@ -1,0 +1,41 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 128 128"
+>
+  <title>夜</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#29275D" />
+      <stop offset="1" stop-color="#63549C" />
+    </linearGradient>
+    <clipPath id="round"><circle cx="64" cy="64" r="60" /></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <circle cx="64" cy="64" r="60" fill="url(#bg)" />
+    <path d="M0 90Q32 76 59 91Q93 74 128 88V128H0Z" fill="#4C4A91" />
+    <path d="M15 88V69H47V100H15Z" fill="#7989C4" />
+    <path d="M10 70L31 51L53 70Z" fill="#A3A7DE" />
+    <path d="M55 102V83H84V111H55Z" fill="#9085CB" />
+    <path d="M50 84L70 65L90 84Z" fill="#B1A4E2" />
+    <path d="M93 95V64H113V100H93Z" fill="#647BB2" />
+    <path d="M89 65L103 52L117 65Z" fill="#8EA3D4" />
+    <rect x="23" y="77" width="7" height="10" rx="1.5" fill="#FFDE91" />
+    <rect x="34" y="77" width="7" height="10" rx="1.5" fill="#FFDE91" />
+    <rect x="64" y="90" width="11" height="12" rx="2" fill="#FFDE91" />
+    <rect x="99" y="73" width="8" height="10" rx="1.5" fill="#FFDE91" />
+    <path d="M0 110Q33 96 61 111Q94 97 128 106V128H0Z" fill="#353A76" />
+    <path
+      d="M63 15L66 24L75 27L66 30L63 39L60 30L51 27L60 24Z"
+      fill="#FFE39B"
+    />
+    <path
+      d="M100 31L102 36L107 38L102 40L100 45L98 40L93 38L98 36Z"
+      fill="#FFE39B"
+    />
+    <circle cx="31" cy="30" r="2" fill="#FFF0B9" />
+    <circle cx="81" cy="49" r="2" fill="#FFF0B9" />
+    <circle cx="45" cy="46" r="1.5" fill="#FFF0B9" />
+  </g>
+</svg>

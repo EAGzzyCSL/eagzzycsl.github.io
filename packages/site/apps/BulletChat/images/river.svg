@@ -1,0 +1,81 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 128 128"
+>
+  <title>江</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#BCE8F5" />
+      <stop offset="1" stop-color="#E1F3E8" />
+    </linearGradient>
+    <clipPath id="round"><circle cx="64" cy="64" r="60" /></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <circle cx="64" cy="64" r="60" fill="url(#bg)" />
+    <circle cx="98" cy="28" r="12" fill="#FFE498" />
+    <path
+      d="M24 26h18"
+      stroke="#F0FCFF"
+      stroke-width="7"
+      stroke-linecap="round"
+    />
+    <circle cx="31" cy="23" r="6" fill="#F0FCFF" />
+    <path
+      d="M0 58L21 42L41 54L65 37L86 49L111 39L128 52V91H0Z"
+      fill="#B3D8BF"
+    />
+    <path d="M0 70Q35 51 62 64Q89 53 128 64V128H0Z" fill="#89C9AC" />
+    <path
+      d="M69 59C43 71 95 75 72 86C51 96 22 96 13 128H115C102 111 70 110 89 97C122 75 65 74 79 59Z"
+      fill="#55B3E7"
+    />
+    <path
+      d="M67 68C61 71 74 73 79 77M72 95L49 105M49 116H75M95 119H104"
+      stroke="#DDF7FF"
+      stroke-width="2.5"
+      fill="none"
+      stroke-linecap="round"
+    />
+    <path
+      d="M9 56Q29 49 34 37M25 48L22 35M29 45L42 43"
+      stroke="#8B9168"
+      stroke-width="3"
+      fill="none"
+      stroke-linecap="round"
+    />
+    <circle cx="22.00" cy="31.75" r="2.75" fill="#FFA5BD" />
+    <circle cx="25.09" cy="34.00" r="2.75" fill="#FFA5BD" />
+    <circle cx="23.91" cy="37.63" r="2.75" fill="#FFA5BD" />
+    <circle cx="20.09" cy="37.63" r="2.75" fill="#FFA5BD" />
+    <circle cx="18.91" cy="34.00" r="2.75" fill="#FFA5BD" />
+    <circle cx="22" cy="35" r="1.6" fill="#FFE392" />
+    <circle cx="34.00" cy="32.10" r="3.3000000000000003" fill="#FF88AE" />
+    <circle cx="37.71" cy="34.79" r="3.3000000000000003" fill="#FF88AE" />
+    <circle cx="36.29" cy="39.16" r="3.3000000000000003" fill="#FF88AE" />
+    <circle cx="31.71" cy="39.16" r="3.3000000000000003" fill="#FF88AE" />
+    <circle cx="30.29" cy="34.79" r="3.3000000000000003" fill="#FF88AE" />
+    <circle cx="34" cy="36" r="1.92" fill="#FFE392" />
+    <circle cx="41.00" cy="40.75" r="2.75" fill="#FFD1DB" />
+    <circle cx="44.09" cy="43.00" r="2.75" fill="#FFD1DB" />
+    <circle cx="42.91" cy="46.63" r="2.75" fill="#FFD1DB" />
+    <circle cx="39.09" cy="46.63" r="2.75" fill="#FFD1DB" />
+    <circle cx="37.91" cy="43.00" r="2.75" fill="#FFD1DB" />
+    <circle cx="41" cy="44" r="1.6" fill="#FFE392" />
+    <circle cx="13.00" cy="50.40" r="2.2" fill="#FFD1DB" />
+    <circle cx="15.47" cy="52.20" r="2.2" fill="#FFD1DB" />
+    <circle cx="14.53" cy="55.10" r="2.2" fill="#FFD1DB" />
+    <circle cx="11.47" cy="55.10" r="2.2" fill="#FFD1DB" />
+    <circle cx="10.53" cy="52.20" r="2.2" fill="#FFD1DB" />
+    <circle cx="13" cy="53" r="1.28" fill="#FFE392" />
+    <path
+      d="M101 84L101 97M107 87L107 99M96 88L96 96"
+      stroke="#439F7A"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+    <path d="M93 79L93 73" stroke="#84735B" stroke-width="1.5" />
+    <path d="M84 79H101L97 83H88Z" fill="#AC7B54" />
+  </g>
+</svg>

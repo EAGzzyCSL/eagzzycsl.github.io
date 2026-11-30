@@ -1,6 +1,5 @@
 import { Manifest } from '@/utils/app'
 
-import avatars from './data/avatars'
 import icon from './icon.svg'
 import coolhueImage from './images/coolhue.png'
 
@@ -13,7 +12,6 @@ export default Manifest.create({
   shortId: 'bullet',
   tableIndex: 1,
   acknowledgements: [
-    ...Manifest.acknowledgeIcon8iconBatch(avatars),
     {
       title: 'coolhue',
       url: 'https://github.com/webkul/coolhue',
