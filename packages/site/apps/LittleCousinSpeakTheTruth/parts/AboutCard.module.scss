@@ -1,4 +1,31 @@
 .about-card {
-  max-width: 300px;
-  margin: 20px;
+  flex: 0 0 auto;
+  align-self: flex-end;
+  width: 100%;
+  max-width: 360px;
+  margin-top: 16px;
+  background: rgb(255 255 255 / 80%);
+  box-shadow: 0 2px 12px rgb(0 0 0 / 5%);
+
+  .paragraph,
+  .source {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .paragraph + .paragraph {
+    margin-top: 8px;
+  }
+
+  .source {
+    padding-top: 10px;
+    margin-bottom: 0;
+    color: #626970;
+    border-top: 1px solid rgb(0 0 0 / 8%);
+
+    .source-link {
+      color: inherit;
+      text-underline-offset: 3px;
+    }
+  }
 }

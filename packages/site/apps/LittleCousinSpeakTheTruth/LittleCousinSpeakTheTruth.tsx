@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react'
+import React, { useState } from 'react'
 
 import { grey as colorGrey } from '@mui/material/colors'
 import { createTheme } from '@mui/material/styles'
@@ -6,12 +6,7 @@ import { GetStaticPropsResult } from 'next'
 
 import AppBarHomeButton from '@/shell/AppBarHomeButton'
 import AppPage from '@/shell/AppPage'
-import SimpleAppBar from '@/shell/SimpleAppBar'
-import {
-  ArrowBackRoundedIcon,
-  MoreHorizRoundedIcon,
-  MoreVertRoundedIcon,
-} from '@/ui/icons'
+import { ArrowBackRoundedIcon, MoreVertRoundedIcon } from '@/ui/icons'
 import {
   AppBar,
   Drawer,
@@ -23,10 +18,11 @@ import {
   Typography,
 } from '@/ui/material'
 
+import courtyard from './assets/courtyard.png'
+import library from './assets/library.png'
 import dataOfChats from './data/chats'
 import styles from './LittleCousinSpeakTheTruth.module.scss'
 import AboutCard from './parts/AboutCard'
-import ReferenceStatement from './parts/ReferenceStatement'
 import WeChatShell from './parts/WeChatShell'
 import { Chats } from './type'
 
@@ -39,105 +35,21 @@ const theme = createTheme({
   },
 })
 
-interface LeftContentProps {
-  useCustomBack?: boolean
-  onTapBack?: () => void
-}
-
-const LeftContent = (props: LeftContentProps): React.JSX.Element => {
-  const { useCustomBack = false, onTapBack = () => undefined } = props
-  return (
-    <div className={styles.contentAbout}>
-      <AppBar position='static'>
-        <Toolbar>
-          {useCustomBack ? (
-            <div className={styles.navBack}>
-              <IconButton
-                edge='start'
-                color='inherit'
-                onClick={onTapBack}
-                size='large'
-              >
-                <ArrowBackRoundedIcon />
-              </IconButton>
-            </div>
-          ) : (
-            <AppBarHomeButton />
-          )}
-
-          <Typography component='h1' variant='h6'>
-            他说破了事实
-          </Typography>
-        </Toolbar>
-      </AppBar>
-      <div className={styles.about}>
-        <AboutCard />
-      </div>
-    </div>
-  )
-}
-interface RightContentProps {
-  onTapBack: () => void
-}
-
-const RightContent = ({ onTapBack }: RightContentProps): React.JSX.Element => (
-  <div className={styles.contentReference}>
-    <AppBar position='static'>
-      <Toolbar>
-        <div className={styles.navBack}>
-          <IconButton
-            edge='start'
-            color='inherit'
-            onClick={onTapBack}
-            size='large'
-          >
-            <ArrowBackRoundedIcon />
-          </IconButton>
-        </div>
-        <Typography component='h1' variant='h6'>
-          参考
-        </Typography>
-      </Toolbar>
-    </AppBar>
-    <div className={styles.reference}>
-      <ReferenceStatement
-        title='插图来源'
-        content='Illustration from Icons8'
-        linkTitle='Icons8'
-        href='https://icons8.com/'
-      />
-      <ReferenceStatement
-        title='微信语音处理'
-        content='silk v3编码转换'
-        linkTitle='V2EX'
-        href='https://www.v2ex.com/t/171735'
-      />
-    </div>
-  </div>
-)
-
 interface CenterContentProps {
   chats: Chats
   onTapAbout: () => void
-  onTapReference: () => void
 }
 
 const CenterContent = ({
   chats,
   onTapAbout,
-  onTapReference,
 }: CenterContentProps): React.JSX.Element => {
   const [menuAnchorEl, setMenuAnchorEl] = React.useState<null | HTMLElement>(
     null,
   )
 
-  const moreIconVert = useRef<SVGSVGElement>(null)
-  const moreIconHoriz = useRef<SVGSVGElement>(null)
-
   const handleTapMore = (event: React.MouseEvent<HTMLButtonElement>): void => {
-    if (event.target === moreIconVert.current) {
-      setMenuAnchorEl(event.currentTarget)
-    }
+    setMenuAnchorEl(event.currentTarget)
   }
 
   const handleCloseMenu = (): void => {
@@ -146,31 +58,25 @@ const CenterContent = ({
 
   return (
     <div className={styles.contentCenter}>
-      <SimpleAppBar
-        title={chats.leftName}
-        hideMenuIcon
-        extraIcons={[
-          {
-            visible: 'always',
-            component: (
-              <>
-                <MoreVertRoundedIcon
-                  ref={moreIconVert}
-                  className={styles.headerMoreVert}
-                  fontSize='large'
-                />
-                <MoreHorizRoundedIcon
-                  ref={moreIconHoriz}
-                  className={styles.headerMoreHoriz}
-                  fontSize='large'
-                />
-              </>
-            ),
-            tooltip: '菜单',
-            onClick: handleTapMore,
-          },
-        ]}
-      />
+      <AppBar position='static'>
+        <Toolbar>
+          <AppBarHomeButton />
+          <Typography component='h1' variant='h6' className={styles.chatTitle}>
+            {chats.leftName}
+          </Typography>
+          <span className={styles.desktopMore} aria-hidden='true'>
+            <MoreVertRoundedIcon fontSize='large' />
+          </span>
+          <IconButton
+            className={styles.mobileMore}
+            color='inherit'
+            aria-label='菜单'
+            onClick={handleTapMore}
+          >
+            <MoreVertRoundedIcon fontSize='large' />
+          </IconButton>
+        </Toolbar>
+      </AppBar>
       <Menu
         anchorEl={menuAnchorEl}
         keepMounted
@@ -184,14 +90,6 @@ const CenterContent = ({
           }}
         >
           关于
-        </MenuItem>
-        <MenuItem
-          onClick={() => {
-            handleCloseMenu()
-            onTapReference()
-          }}
-        >
-          参考
         </MenuItem>
       </Menu>
       <div className={styles.containerWeChat}>
@@ -210,13 +108,23 @@ const LittleCousinSpeakTheTruth = ({
 }: LittleCousinSpeakTheTruthProps): React.JSX.Element => {
   const [aboutVisible, setAboutVisible] = useState(false)
 
-  const [referenceVisible, setReferenceVisible] = useState(false)
-
   return (
     <AppPage title='他说破了事实' theme={theme} fullHeight>
       <section className={styles.littleCousinSpeakTheTruth}>
         <div className={styles.leftPanel}>
-          <LeftContent />
+          <div className={styles.pageHeading}>
+            <AppBarHomeButton />
+            <Typography component='h1' variant='h6'>
+              他说破了事实
+            </Typography>
+          </div>
+          <div className={styles.scene}>
+            <img
+              className={styles.illustration}
+              src={courtyard}
+              alt='小表弟在冬日院子里拿手机说话'
+            />
+          </div>
         </div>
         <div className={styles.centerPanel}>
           <Paper
@@ -230,15 +138,18 @@ const LittleCousinSpeakTheTruth = ({
               onTapAbout={() => {
                 setAboutVisible(true)
               }}
-              onTapReference={() => {
-                setReferenceVisible(true)
-              }}
             />
           </Paper>
         </div>
         <div className={styles.rightPanel}>
-          {/* eslint-disable-next-line @typescript-eslint/no-empty-function */}
-          <RightContent onTapBack={() => {}} />
+          <div className={styles.scene}>
+            <img
+              className={styles.illustration}
+              src={library}
+              alt='大学生在图书馆用电脑完成作业'
+            />
+          </div>
+          <AboutCard />
         </div>
         <Drawer
           anchor='right'
@@ -247,25 +158,36 @@ const LittleCousinSpeakTheTruth = ({
             setAboutVisible(false)
           }}
         >
-          <LeftContent
-            useCustomBack
-            onTapBack={() => {
-              setAboutVisible(false)
-            }}
-          />
-        </Drawer>
-        <Drawer
-          anchor='right'
-          open={referenceVisible}
-          onClose={() => {
-            setReferenceVisible(false)
-          }}
-        >
-          <RightContent
-            onTapBack={() => {
-              setReferenceVisible(false)
-            }}
-          />
+          <div className={styles.drawerContent}>
+            <AppBar position='static'>
+              <Toolbar>
+                <IconButton
+                  edge='start'
+                  color='inherit'
+                  aria-label='关闭关于'
+                  onClick={() => {
+                    setAboutVisible(false)
+                  }}
+                >
+                  <ArrowBackRoundedIcon />
+                </IconButton>
+                <Typography variant='h6'>关于</Typography>
+              </Toolbar>
+            </AppBar>
+            <div className={styles.drawerScenes}>
+              <img
+                className={styles.drawerIllustration}
+                src={courtyard}
+                alt='小表弟在冬日院子里拿手机说话'
+              />
+              <img
+                className={styles.drawerIllustration}
+                src={library}
+                alt='大学生在图书馆用电脑完成作业'
+              />
+            </div>
+            <AboutCard />
+          </div>
         </Drawer>
       </section>
     </AppPage>

@@ -1,123 +1,116 @@
 @use './parts/weChat.scss' as *;
 
 .little-cousin-speak-the-truth {
-  display: flex;
-  align-items: stretch;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(340px, 56vh, 480px) minmax(0, 1fr);
   width: 100%;
   height: 100%;
   background-color: $we-chat-bg;
 
   .left-panel,
-  .center-panel,
   .right-panel {
-    height: 100%;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    padding: 20px;
+    overflow: auto;
+  }
+
+  .left-panel {
+    padding-top: 0;
+  }
+
+  .page-heading {
+    display: flex;
+    flex: 0 0 64px;
+    gap: 8px;
+    align-items: center;
+    color: #50555b;
+  }
+
+  .scene {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    min-height: 160px;
+
+    .illustration {
+      display: block;
+      width: 100%;
+      max-width: 520px;
+      max-height: 52vh;
+      object-fit: contain;
+    }
   }
 
   .center-panel {
-    .content-center {
-      display: flex;
-      flex-direction: column;
-      width: 100%;
-      height: 100%;
-
-      .header-more-horiz,
-      .header-more-vert {
-        display: none;
-      }
-
-      .container-we-chat {
-        flex: 0 1 auto;
-        overflow: hidden;
-      }
-    }
+    height: 100%;
+    min-height: 0;
   }
 
-  @media (orientation: landscape) {
-    .left-panel {
-      flex: 8 1 auto;
-    }
-
-    .center-panel {
-      flex: 0 1 56vh;
-
-      .content-center {
-        .header-more-horiz {
-          display: block;
-        }
-      }
-    }
-
-    .right-panel {
-      flex: 5 0 auto;
-    }
+  .content-center {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
   }
 
-  @media (orientation: portrait) {
+  .chat-title {
+    flex: 1 1 auto;
+  }
+
+  .desktop-more {
+    display: flex;
+    padding: 8px;
+  }
+
+  .mobile-more {
+    display: none;
+  }
+
+  .container-we-chat {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  @media (width < 1000px) {
+    grid-template-columns: minmax(0, 1fr);
+
+    .desktop-more {
+      display: none;
+    }
+
+    .mobile-more {
+      display: inline-flex;
+    }
+
     .left-panel,
     .right-panel {
       display: none;
     }
 
     .center-panel {
-      flex: 1 1 auto;
-
-      .content-center {
-        .header-more-vert {
-          display: block;
-        }
-      }
+      width: 100%;
+      max-width: 560px;
+      margin: 0 auto;
     }
   }
 }
 
-// material-ui会把Drawer渲染在body下，所以选择器不能带组件根节点
-.content-about,
-.content-reference {
-  display: flex;
-  flex-direction: column;
+.drawer-content {
+  width: min(360px, 100vw);
+}
+
+.drawer-scenes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  padding: 20px 12px 0;
+}
+
+.drawer-illustration {
+  display: block;
   width: 100%;
-  height: 100%;
-}
-
-.content-about {
-  .about {
-    display: flex;
-    flex: 1 0 auto;
-    align-items: center;
-    justify-content: center;
-  }
-
-  @media (orientation: landscape) {
-    .nav-back {
-      display: none;
-    }
-  }
-
-  @media (orientation: portrait) {
-    .nav-back {
-      display: block;
-    }
-  }
-}
-
-.content-reference {
-  .reference {
-    display: flex;
-    flex: 1 0 auto;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-  }
-
-  @media (orientation: landscape) {
-    .nav-back {
-      display: none;
-    }
-  }
-
-  @media (orientation: portrait) {
-    .nav-back {
-      display: block;
-    }
-  }
 }

@@ -1,6 +1,5 @@
 import { Manifest } from '@/utils/app'
 
-import imageClassroom from './assets/about-header.png'
 import icon from './icon.svg'
 
 export default Manifest.create({
@@ -11,13 +10,4 @@ export default Manifest.create({
     '/': 'LittleCousinSpeakTheTruth.tsx',
   },
   tableIndex: 1,
-  acknowledgements: [
-    {
-      type: 'image',
-      title: '课堂插图',
-      image: imageClassroom,
-      url: 'https://icons8.cn/illustrations/illustration/pluto-96',
-      brief: '课堂插图 来自icons8.cn',
-    },
-  ],
 })
