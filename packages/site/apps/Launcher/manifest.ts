@@ -2,7 +2,7 @@ import { Manifest } from '@/utils/app'
 
 import imageSwiper from './assets/swiper.png'
 import imageWallpaper from './assets/wallpaper.svg'
-import icon from './icon.png'
+import icon from './icon.svg'
 
 export default Manifest.create({
   root: '/',
@@ -14,7 +14,6 @@ export default Manifest.create({
   },
   tableIndex: 0,
   acknowledgements: [
-    Manifest.acknowledgeIcon8icon(icon),
     {
       type: 'image',
       title: '桌面壁纸',

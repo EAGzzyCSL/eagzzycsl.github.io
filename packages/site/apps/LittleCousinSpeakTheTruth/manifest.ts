@@ -1,7 +1,7 @@
 import { Manifest } from '@/utils/app'
 
 import imageClassroom from './assets/about-header.png'
-import icon from './icon.png'
+import icon from './icon.svg'
 
 export default Manifest.create({
   icon,
@@ -12,7 +12,6 @@ export default Manifest.create({
   },
   tableIndex: 1,
   acknowledgements: [
-    Manifest.acknowledgeIcon8icon(icon),
     {
       type: 'image',
       title: '课堂插图',

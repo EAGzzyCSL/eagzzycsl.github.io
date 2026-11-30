@@ -10,7 +10,7 @@ import iconForOpenSource from './assets/icons/open-source.png'
 import iconForPay from './assets/icons/pay.png'
 import iconForWeb from './assets/icons/web.png'
 import iconForWindows from './assets/icons/windows.png'
-import icon from './icon.png'
+import icon from './icon.svg'
 
 export default Manifest.create({
   icon,
@@ -22,7 +22,6 @@ export default Manifest.create({
   tableIndex: 0,
   acknowledgements: [
     ...Manifest.acknowledgeIcon8iconBatch([
-      icon,
       iconForAD,
       iconForAndroid,
       iconForLinux,

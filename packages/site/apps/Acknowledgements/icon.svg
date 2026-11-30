@@ -1,0 +1,31 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 24 24"
+  fill="none"
+>
+  <title>致谢图标</title>
+  <g
+    stroke="#434B55"
+    stroke-width="1.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path
+      d="M2.5 10L11 3.2Q12 2.4 13 3.2L21.5 10V19.5Q21.5 21 20 21H4Q2.5 21 2.5 19.5Z"
+      fill="#FFD35A"
+    />
+    <rect x="6" y="3" width="12" height="14" rx="1.2" fill="#FFFFFF" />
+    <path
+      d="M12 12L8.8 9C7.2 7.4 9.4 5.5 12 7.7C14.6 5.5 16.8 7.4 15.2 9Z"
+      fill="#FF4073"
+      stroke="none"
+    />
+    <path
+      d="M2.5 10L12 16L21.5 10V19.5Q21.5 21 20 21H4Q2.5 21 2.5 19.5Z"
+      fill="#71C2FF"
+    />
+    <path d="M3.5 20L9 14.3M20.5 20L15 14.3" stroke-width=".8" />
+  </g>
+</svg>

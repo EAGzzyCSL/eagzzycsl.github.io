@@ -1,0 +1,22 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 24 24"
+  fill="none"
+>
+  <title>弹幕</title>
+  <g
+    stroke="#434B55"
+    stroke-width="1.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <rect x="2" y="4" width="20" height="16" rx="2" fill="#FFFFFF" />
+    <path
+      d="M5 8H12M15 8H19M5 12H8M11 12H19M5 16H14"
+      stroke="#AC8AFF"
+      stroke-width="1.5"
+    />
+  </g>
+</svg>

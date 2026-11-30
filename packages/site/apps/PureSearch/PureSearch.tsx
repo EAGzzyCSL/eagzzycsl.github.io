@@ -16,7 +16,7 @@ import {
   IconButton,
 } from '@/ui/material'
 
-import icon from './icon.png'
+import icon from './icon.svg'
 import styles from './PureSearch.module.scss'
 import theme from './theme'
 

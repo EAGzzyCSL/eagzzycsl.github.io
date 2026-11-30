@@ -1,0 +1,35 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 24 24"
+  fill="none"
+>
+  <title>关于：彩色演示文稿</title>
+  <g
+    stroke="#434B55"
+    stroke-width="1.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M10 14.5L5 22M14 14.5L19 22M7 19H17" />
+    <rect x="2.5" y="2.5" width="19" height="13" rx="1" fill="#FFFFFF" />
+    <rect
+      x="5"
+      y="5"
+      width="6.5"
+      height="2.7"
+      rx=".6"
+      fill="#FFD35A"
+      stroke="none"
+    />
+    <path d="M5.5 10H10.5M5.5 12.5H9" stroke-width=".8" />
+    <path d="M1.5 2.5H22.5" stroke-width="1.4" />
+    <path
+      d="M14 7Q14 5 16.2 5Q18.5 5 18.5 7Q18.5 8.2 17.2 8.9Q16.2 9.4 16.2 10.2"
+      stroke="#71C2FF"
+      stroke-width="1.5"
+    />
+    <circle cx="16.2" cy="12.4" r=".7" fill="#71C2FF" stroke="none" />
+  </g>
+</svg>

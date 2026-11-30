@@ -1,0 +1,24 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 24 24"
+  fill="none"
+>
+  <title>更新记录时间轴</title>
+  <g
+    stroke="#434B55"
+    stroke-width="1.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M5.5 5V20" />
+    <circle cx="5.5" cy="5" r="2.4" fill="#AC8AFF" />
+    <circle cx="5.5" cy="12" r="1.7" fill="#71C2FF" />
+    <circle cx="5.5" cy="19" r="1.7" fill="#FFFFFF" />
+    <path d="M11 4H20M11 11H20M11 18H18" />
+    <path d="M11 7H17" stroke="#AC8AFF" />
+    <path d="M11 14H16" stroke="#71C2FF" />
+    <path d="M11 21H15" />
+  </g>
+</svg>

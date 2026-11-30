@@ -1,0 +1,68 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 128 128"
+  fill="none"
+>
+  <title>球形地图内壁</title>
+  <defs>
+    <clipPath id="interior"><circle cx="64" cy="64" r="51" /></clipPath>
+    <radialGradient id="inner-light" cx="50%" cy="38%" r="65%">
+      <stop stop-color="#DDF2FF" />
+      <stop offset=".58" stop-color="#71C2FF" />
+      <stop offset="1" stop-color="#318FC3" />
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#interior)">
+    <circle cx="64" cy="64" r="51" fill="url(#inner-light)" />
+    <g
+      fill="#67D69B"
+      stroke="#434B55"
+      stroke-width="2.1"
+      stroke-linejoin="round"
+    >
+      <path
+        transform="translate(30 42) scale(.82) translate(-30 -42)"
+        d="M18 39L24 30L31 26L36 29L40 27L42 32L38 37L40 41L35 45L31 44L28 49L28 54L24 57L22 51L18 47Z"
+      />
+      <path
+        transform="translate(77 38) scale(.84) translate(-77 -38)"
+        d="M49 34L54 29L56 23L61 25L60 30L68 26L76 27L82 23L94 29L105 36L102 43L93 43L87 47L82 48L79 56L75 47L68 43L61 44L56 39L50 40Z"
+      />
+      <path
+        transform="translate(63 62) scale(.8) translate(-63 -62)"
+        d="M53 46L62 44L69 47L73 53L80 57L73 63L70 73L65 81L61 84L57 79L55 69L48 61L47 53Z"
+      />
+    </g>
+    <g stroke="#FFFFFF" stroke-opacity=".8" stroke-width="1.6" fill="none">
+      <path
+        d="M14 50Q64 72 114 50M18 81Q64 105 110 81M29 99Q64 119 99 99M64 13C35 30 26 77 46 111M64 13C93 30 102 77 82 111"
+      />
+    </g>
+    <g
+      fill="#67D69B"
+      fill-opacity=".55"
+      stroke="#434B55"
+      stroke-width="2.1"
+      stroke-linejoin="round"
+    >
+      <path
+        transform="translate(33 80) scale(.82) translate(-33 -80)"
+        d="M26 62L33 60L39 64L43 70L41 77L37 82L35 90L31 98L28 101L29 90L27 82L24 75L23 68Z"
+      />
+      <path
+        transform="translate(102 85) scale(.8) translate(-102 -85)"
+        d="M96 79L104 75L110 80L112 88L106 93L99 91L94 92L91 87L92 82Z"
+      />
+    </g>
+    <path
+      d="M31 110L39 105L46 105L49 100L56 101L60 95L66 94L70 98L77 97L81 102L89 104L98 111L91 120H38Z"
+      fill="#FFFFFF"
+      stroke="#434B55"
+      stroke-width="2.5"
+      stroke-linejoin="round"
+    />
+  </g>
+  <circle cx="64" cy="64" r="51" stroke="#434B55" stroke-width="4.5" />
+</svg>

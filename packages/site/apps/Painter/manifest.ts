@@ -1,7 +1,7 @@
 import { Manifest } from '@/utils/app'
 
 import pinyinImage from './assets/pinyin.png'
-import icon from './icon.png'
+import icon from './icon.svg'
 
 export default Manifest.create({
   icon,
@@ -11,7 +11,6 @@ export default Manifest.create({
   },
   tableIndex: 1,
   acknowledgements: [
-    Manifest.acknowledgeIcon8icon(icon),
     {
       type: 'openSource',
       url: 'https://pinyin.js.org/',

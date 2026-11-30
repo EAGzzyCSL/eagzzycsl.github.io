@@ -1,0 +1,45 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 24 24"
+  fill="none"
+>
+  <title>调色盘与平头画刷</title>
+  <g
+    stroke="#434B55"
+    stroke-width="1.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path
+      d="M11.2 3.2C5.7 3.2 1.8 6.7 1.8 11.5C1.8 16.3 5.6 19.8 10.5 19.8C13.2 19.8 14.9 18.8 14.9 17.3C14.9 16.3 13.8 15.8 13.8 14.7C13.8 13.6 14.7 13.1 16.2 13.1H17.6C19.8 13.1 20.9 12 20.9 10.3C20.9 6.2 16.5 3.2 11.2 3.2Z"
+      fill="#FFFFFF"
+    />
+    <g stroke="none">
+      <circle cx="5.6" cy="10.2" r="1.55" fill="#FF4073" />
+      <circle cx="8.5" cy="6.8" r="1.55" fill="#FFD35A" />
+      <circle cx="13" cy="6.5" r="1.55" fill="#71C2FF" />
+      <circle cx="17" cy="8.6" r="1.55" fill="#AC8AFF" />
+    </g>
+    <ellipse
+      cx="8"
+      cy="15.8"
+      rx="1.9"
+      ry="1.45"
+      transform="rotate(-25 8 15.8)"
+    />
+    <g transform="translate(18.5 14) rotate(22)">
+      <path
+        d="M-1.05 0L-1.35-9Q-1.35-10.5 0-10.5Q1.35-10.5 1.35-9L1.05 0Z"
+        fill="#AC8AFF"
+      />
+      <rect x="-1.9" y="0" width="3.8" height="3.2" rx=".45" fill="#FFFFFF" />
+      <path
+        d="M-1.9 3.2H1.9L2.2 7.3Q2.2 7.8 1.7 7.8H-1.7Q-2.2 7.8-2.2 7.3Z"
+        fill="#71C2FF"
+      />
+      <path d="M-.65 5.4V7.5M.65 5.4V7.5" stroke-width=".5" />
+    </g>
+  </g>
+</svg>

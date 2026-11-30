@@ -1,0 +1,31 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 24 24"
+  fill="none"
+>
+  <title>一语中的</title>
+  <g
+    stroke="#434B55"
+    stroke-width="1.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path
+      d="M5 3H18Q21 3 21 6V12Q21 15 18 15H17V18L13 15H5Q2 15 2 12V6Q2 3 5 3Z"
+      fill="#71C2FF"
+    />
+    <g fill="#FFFFFF" stroke="none">
+      <circle cx="7" cy="8" r="1" />
+      <circle cx="11.5" cy="8" r="1" />
+      <circle cx="16" cy="8" r="1" />
+    </g>
+    <path
+      d="M4 11H11Q13 11 13 13V18Q13 20 11 20H7L4 22V20Q2 20 2 18V13Q2 11 4 11Z"
+      fill="#FFD35A"
+    />
+    <path d="M7.5 13.5V16" stroke-width="1.6" />
+    <circle cx="7.5" cy="18" r=".7" fill="#434B55" stroke="none" />
+  </g>
+</svg>

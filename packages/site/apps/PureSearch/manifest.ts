@@ -1,6 +1,6 @@
 import { Manifest } from '@/utils/app'
 
-import icon from './icon.png'
+import icon from './icon.svg'
 
 export default Manifest.create({
   icon,
@@ -10,7 +10,6 @@ export default Manifest.create({
   },
   shortId: 'search',
   tableIndex: 1,
-  acknowledgements: [Manifest.acknowledgeIcon8icon(icon)],
   changelog: [
     {
       date: '2022-10-14',

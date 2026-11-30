@@ -3,7 +3,7 @@ import { Manifest } from '@/utils/app'
 import cylindricalProjectionLight from './assets/eo_base_2020_clean_geo.webp'
 import three from './assets/three.svg'
 import cylindricalProjectionDark from './assets/world.topo.bathy.200407.3.webp'
-import icon from './icon.png'
+import icon from './icon.svg'
 
 export default Manifest.create({
   icon,
@@ -14,7 +14,6 @@ export default Manifest.create({
   },
   tableIndex: 1,
   acknowledgements: [
-    Manifest.acknowledgeIcon8icon(icon),
     {
       type: 'image',
       image: cylindricalProjectionDark,
