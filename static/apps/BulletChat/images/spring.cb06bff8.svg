@@ -1,0 +1,65 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 128 128"
+>
+  <title>春</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#E4F6B9" />
+      <stop offset="1" stop-color="#C6ED98" />
+    </linearGradient>
+    <clipPath id="round"><circle cx="64" cy="64" r="60" /></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <circle cx="64" cy="64" r="60" fill="url(#bg)" />
+    <circle cx="91" cy="32" r="14" fill="#FFDD78" />
+    <circle cx="91" cy="32" r="19" fill="#FFE797" opacity=".25" />
+    <path d="M0 77Q24 56 59 76Q96 56 128 72V128H0Z" fill="#9CDA6D" />
+    <path d="M0 91Q34 72 72 92Q98 100 128 82V128H0Z" fill="#6CC579" />
+    <path
+      d="M77 128C81 110 57 107 63 95C67 86 87 83 81 74C99 86 78 94 78 101C78 110 105 115 105 128Z"
+      fill="#DFF1B7"
+    />
+    <path
+      d="M8 6Q28 25 62 20"
+      fill="none"
+      stroke="#729B63"
+      stroke-width="4"
+      stroke-linecap="round"
+    />
+    <path
+      d="M24 18Q16 39 25 57M40 22Q32 40 40 54M56 22Q50 33 53 43"
+      fill="none"
+      stroke="#51B77B"
+      stroke-width="2"
+    />
+    <path
+      d="M20 27Q9 29 16 38Q23 34 20 27M20 40Q29 38 28 49Q19 49 20 40M36 30Q25 30 30 41Q38 38 36 30M37 43Q46 39 46 50Q39 53 37 43M53 30Q62 27 61 37Q55 39 53 30"
+      fill="#6CCB83"
+    />
+    <path
+      d="M66 53Q72 49 78 54L74 58L81 61Q69 60 66 53M90 62Q96 58 102 62L98 66L104 69Q93 69 90 62"
+      fill="#3D6B82"
+    />
+    <circle cx="27.00" cy="91.75" r="2.75" fill="#FFF4CE" />
+    <circle cx="30.09" cy="94.00" r="2.75" fill="#FFF4CE" />
+    <circle cx="28.91" cy="97.63" r="2.75" fill="#FFF4CE" />
+    <circle cx="25.09" cy="97.63" r="2.75" fill="#FFF4CE" />
+    <circle cx="23.91" cy="94.00" r="2.75" fill="#FFF4CE" />
+    <circle cx="27" cy="95" r="1.6" fill="#FFE392" />
+    <circle cx="42.00" cy="104.40" r="2.2" fill="#FFD66A" />
+    <circle cx="44.47" cy="106.20" r="2.2" fill="#FFD66A" />
+    <circle cx="43.53" cy="109.10" r="2.2" fill="#FFD66A" />
+    <circle cx="40.47" cy="109.10" r="2.2" fill="#FFD66A" />
+    <circle cx="39.53" cy="106.20" r="2.2" fill="#FFD66A" />
+    <circle cx="42" cy="107" r="1.28" fill="#FFE392" />
+    <circle cx="111.00" cy="98.40" r="2.2" fill="#FF9AB5" />
+    <circle cx="113.47" cy="100.20" r="2.2" fill="#FF9AB5" />
+    <circle cx="112.53" cy="103.10" r="2.2" fill="#FF9AB5" />
+    <circle cx="109.47" cy="103.10" r="2.2" fill="#FF9AB5" />
+    <circle cx="108.53" cy="100.20" r="2.2" fill="#FF9AB5" />
+    <circle cx="111" cy="101" r="1.28" fill="#FFE392" />
+  </g>
+</svg>

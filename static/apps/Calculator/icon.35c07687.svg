@@ -1,0 +1,29 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="256"
+  height="256"
+  viewBox="0 0 24 24"
+  fill="none"
+>
+  <title>计算器</title>
+  <g
+    stroke="#434B55"
+    stroke-width="1.1"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <rect x="4" y="2" width="16" height="20" rx="2" fill="#FFFFFF" />
+    <rect x="6.5" y="4.5" width="11" height="4.5" rx=".8" fill="#71C2FF" />
+    <path d="M13.5 7H15.5" stroke-width=".8" />
+    <g stroke="none" fill="#434B55">
+      <rect x="6.5" y="11.5" width="2.5" height="2" rx=".45" />
+      <rect x="10.75" y="11.5" width="2.5" height="2" rx=".45" />
+      <rect x="6.5" y="14.75" width="2.5" height="2" rx=".45" />
+      <rect x="10.75" y="14.75" width="2.5" height="2" rx=".45" />
+      <rect x="6.5" y="18" width="2.5" height="2" rx=".45" />
+      <rect x="10.75" y="18" width="2.5" height="2" rx=".45" />
+      <rect x="15" y="11.5" width="2.5" height="2" rx=".45" fill="#71C2FF" />
+      <rect x="15" y="14.75" width="2.5" height="5.25" rx=".6" fill="#FFD35A" />
+    </g>
+  </g>
+</svg>
